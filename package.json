@@ -1,0 +1,48 @@
+{
+  "name": "gemchat",
+  "version": "1.0.3",
+  "description": "A simple CLI based chatbot powered by Gemini",
+  "main": "./cli-chats/gemini-streaming.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node cli-chats/gemini-streaming.ts",
+    "chat:gemini:stream": "ts-node cli-chats/gemini-streaming.ts",
+    "chat:gemini:context": "ts-node cli-chats/gemini-with-context.ts",
+    "chat:gemini:history": "ts-node cli-chats/gemini-with-history.ts",
+    "chat:azure": "ts-node cli-chats/azure-openai.ts",
+    "story:gemini": "node storybooks/gemini-storybook.js",
+    "image:gemini": "node image-generation/gemini-image.js",
+    "image:together": "node image-generation/together-image.js",
+    "agent:blog:advanced": "ts-node agents/blog-langraph-with-hitl.ts",
+    "agent:blog:basic": "ts-node agents/blog-langraph-basic.ts",
+    "build": "tsc"
+  },
+  "keywords": [
+    "ai",
+    "chat",
+    "gemini"
+  ],
+  "author": "Jefreesujit",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "dotenv": "^16.4.4",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "@langchain/community": "^1.0.0",
+    "@langchain/core": "^1.0.0",
+    "@langchain/google-genai": "^1.0.0",
+    "@langchain/langgraph": "^1.0.0",
+    "@langchain/openai": "^1.0.0",
+    "langchain": "^1.0.0",
+    "openai-edge": "^1.2.2",
+    "together-ai": "^0.16.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "bin": {
+    "gemchat": "./dist/cli-chats/gemini-streaming.js"
+  }
+}
